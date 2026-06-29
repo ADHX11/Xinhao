@@ -1,0 +1,14 @@
+/Debug/
+
+*.obj
+*.d
+*.out
+*.map
+*_linkInfo.xml
+ccsObjs.opt
+ccsLinker.opt
+
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
