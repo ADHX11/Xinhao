@@ -29,11 +29,11 @@ int main(void)
 //    EEPROM_Example();
 //    Adc_Example();
 //    Dac_Example();
-//    Adda_Example();
+    Adda_Example();
 //    Adda_Different_Freq_Example();
     // LCD_Example1();
     // LCD_Example2();
-    Touch_Example();
+//    Touch_Example();
 
 
     while (1)
@@ -41,4 +41,3 @@ int main(void)
 
     }
 }
-
